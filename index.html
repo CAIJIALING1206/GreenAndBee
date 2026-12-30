@@ -1,0 +1,513 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#FAF8F5">
+  <meta name="description" content="綠碧農場 Green And Bee，一份來自自然的初心，讓純淨成為生活的日常">
+  <title>綠碧農場 Green And Bee｜來自自然的純粹好蜜</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" type="image/png" href="img/綠碧農場_LOGO.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link
+    href="https://fonts.googleapis.com/css2?family=Noto+Sans+TC:wght@300;400;500;600;700&family=Noto+Serif+TC:wght@400;500;600;700&display=swap"
+    rel="stylesheet">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="container nav-wrap">
+      <a class="brand" href="#home" aria-label="綠碧農場首頁">
+        <a class="brand" href="#home" aria-label="綠碧農場首頁">
+          <img src="img/綠碧農場_LOGO.png" alt="綠碧農場 Green And Bee" class="brand-image">
+        </a>
+        <nav class="nav-links" aria-label="主要導覽">
+          <a href="#home">首頁</a><a href="#about">品牌故事</a><a href="#journal">蜂場紀錄</a><a href="#products">蜂產品</a><a
+            href="#education">蜜蜂 QA</a><a href="#contact">聯絡我們</a>
+        </nav>
+        <div class="nav-actions">
+          <button class="icon-btn cart-trigger" id="openCart" aria-label="開啟購物車">
+            <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 3h2l2.4 12.2a2 2 0 0 0 2 1.6h8.8a2 2 0 0 0 2-1.6L22 7H6" />
+              <circle cx="10" cy="21" r="1" />
+              <circle cx="19" cy="21" r="1" />
+            </svg>
+            <span class="cart-count" id="cartCount">0</span>
+          </button>
+          <button class="icon-btn menu-toggle" id="menuToggle" aria-label="開啟選單">
+            <svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5">
+              <path d="M3 7h18M3 12h18M3 17h18" />
+            </svg>
+          </button>
+        </div>
+    </div>
+    <nav class="mobile-nav" id="mobileNav" aria-label="手機導覽">
+      <a href="#home">首頁</a><a href="#about">品牌故事</a><a href="#journal">蜂場紀錄</a><a href="#products">蜂產品</a><a
+        href="#education">蜜蜂 QA 與食農教育</a><a href="#contact">聯絡我們</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero" id="home">
+      <div class="hero-content">
+        <div class="hero-kicker">GREEN AND BEE · FROM NATURE</div>
+        <h1>一份來自自然的初心，<br><span>讓純淨成為生活的日常</span></h1>
+        <p class="hero-copy">從蜂場出發，細心照顧每一個採蜜環節。從一顆創業的種子，走進蜜蜂的世界。</p>
+        <a class="btn" href="#products">探索蜂蜜系列 <span>→</span></a>
+        <div class="scroll-cue">SCROLL TO DISCOVER</div>
+      </div>
+      <div class="hero-note">NATURE · CARE · HONEY</div>
+    </section>
+
+    <section class="section about-section" id="about">
+      <div class="container about-grid">
+        <div class="about-visual">
+          <!-- ABOUT 品牌故事主圖：日後替換為綠碧農場蜂場環境照片 -->
+          <img class="about-main-img" id="aboutMainImage" src="img/品牌故事主圖.JPG" alt="陽光灑落的森林">
+          <!-- ABOUT 品牌故事輔助圖：日後替換為養蜂工作或蜂巢近照 -->
+          <img class="about-accent-img" id="aboutAccentImage" src="img/品牌故事副圖.JPG" alt="自然生態景色">
+          <div class="about-number">01</div>
+        </div>
+        <div class="about-copy">
+          <span class="eyebrow">OUR STORY</span>
+          <h2 id="aboutTitle">從一顆創業的種子，<br>走進蜜蜂的世界。</h2>
+          <p id="aboutText">每一個農場的誕生，都有一段屬於自己的故事。綠碧農場的故事，始於一個對土地的感觸，以及一份想要創造不同生活價值的初心。</p>
+          <p id="aboutText2">
+            我並非農家子弟，也沒有農業相關科系的背景。年輕時從軍校畢業，投入軍旅生涯多年，歷經不同職務的歷練，培養出紀律、管理與執行能力。退伍後轉入金融業，接觸不同領域的人與事，也從許多創業者身上，看見了為理想努力、克服困難的勇氣。直到有一天，想起老家那片荒廢已久的祖傳農地，心中不禁感嘆，土地若只是閒置，實在可惜；祖輩留下來的資源，如果沒有人願意接續，也將逐漸失去原有的價值。於是，一個從農創業的念頭，慢慢在心中萌芽。沒有農業背景，就從學習開始；沒有經驗，就從實作中累積。
+          </p>
+          <p id="aboutText3">在家人的支持下，我選擇投入養蜂產業，從蜜蜂的習性、蜂群管理、蜂王培育，到蜂產品生產，一步一步摸索，逐漸走進這個充滿生命力，卻也充滿挑戰的世界。</p>
+          <div class="carousel-controls">
+            <button class="carousel-arrow" id="aboutPrev" aria-label="上一則品牌故事">←</button>
+            <button class="carousel-arrow" id="aboutNext" aria-label="下一則品牌故事">→</button>
+            <div class="carousel-progress"><span id="aboutProgress"></span></div>
+            <span class="carousel-index" id="aboutIndex">01 / 03</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section journal-section" id="journal">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">FROM OUR APIARY</span>
+          <h2>蜂場日常，記錄每一份用心。</h2>
+          <p>從蜂箱照護到蜂蜜採收，邀請你走進綠碧農場，看看一瓶蜂蜜背後的日常。</p>
+        </div>
+        <div class="journal-grid">
+          <article class="journal-card">
+            <div class="journal-image">
+              <!-- JOURNAL 蜂場日常照片：替換為實際蜂箱與養蜂紀錄 -->
+              <img src="img/蜂場日常，記錄每一份用心3.JPG" alt="蜂巢與蜂蜜">
+              <span class="journal-tag">APIARY LIFE</span>
+            </div>
+            <div class="journal-body">
+              <h3>蜂場日常</h3>
+              <p>認識蜜蜂的生活，也記錄我們如何照顧蜂群與蜂場環境。</p><a class="text-link" href="#contact">了解更多　→</a>
+            </div>
+          </article>
+          <article class="journal-card">
+            <div class="journal-image">
+              <!-- JOURNAL 採蜜過程照片：替換為實際採蜜、取蜜及裝瓶照片 -->
+              <img src="img/蜂場日常，記錄每一份用心5.JPG" alt="金黃色蜂蜜">
+              <span class="journal-tag">HONEY HARVEST</span>
+            </div>
+            <div class="journal-body">
+              <h3>採蜜紀錄</h3>
+              <p>跟著季節走進採蜜現場，了解蜂蜜從蜂巢到瓶中的過程。</p><a class="text-link" href="#contact">了解更多　→</a>
+            </div>
+          </article>
+          <article class="journal-card">
+            <div class="journal-image">
+              <!-- JOURNAL 農場影片封面：日後可替換為影片縮圖並加入實際影片連結 -->
+              <img src="img/蜂場日常，記錄每一份用心4.JPG" alt="農場自然環境">
+              <span class="journal-tag">FARM FILM</span>
+            </div>
+            <div class="journal-body">
+              <h3>農場影像紀實</h3>
+              <p>用影像認識農場風景、蜜蜂生態，以及我們每天的工作。</p><a class="text-link" href="#contact">影片與參訪洽詢　→</a>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section products-section" id="products">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow">OUR HONEY & PRODUCTS</span>
+          <h2>把大自然的風味，帶回家。</h2>
+          <p>依照不同蜜源與使用情境，挑選適合自己的蜂產品。每一項商品皆可加入購物車。</p>
+        </div>
+        <div class="product-toolbar">
+          <div class="filter-list" id="productFilters">
+            <button class="filter-btn active" data-filter="all">全部商品</button>
+            <button class="filter-btn" data-filter="honey">蜂蜜</button>
+            <button class="filter-btn" data-filter="gift">禮盒／組合</button>
+            <button class="filter-btn" data-filter="pollen">蜂花粉</button>
+            <button class="filter-btn" data-filter="royal">蜂王乳</button>
+          </div>
+          <span style="font-size:.72rem;color:var(--muted)">共 13 項商品規格</span>
+        </div>
+        <div class="product-grid" id="productGrid">
+          <!-- PRODUCT 商品照片：以下為預覽圖，日後請依商品規格替換成綠碧農場實際商品攝影 -->
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/龍眼蜜 玻璃瓶.png">經典蜂蜜</span></div>
+            <div class="product-info"><span class="product-category">HONEY · LONGAN</span>
+              <h3>龍眼蜜</h3>
+              <div class="product-spec">700g｜玻璃瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$700</div><button class="add-btn" data-id="p01"
+                  aria-label="加入龍眼蜜 700g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/龍眼蜜 塑膠瓶.png" alt="龍眼蜜商品預覽"><span class="product-label">方便擠壓</span>
+            </div>
+            <div class="product-info"><span class="product-category">HONEY · LONGAN</span>
+              <h3>龍眼蜜</h3>
+              <div class="product-spec">250g｜軟式擠壓瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$280</div><button class="add-btn" data-id="p02"
+                  aria-label="加入龍眼蜜 250g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/龍眼蜜 小寶石罐.png" alt="龍眼蜜商品預覽"><span class="product-label">隨身小瓶</span>
+            </div>
+            <div class="product-info"><span class="product-category">HONEY · LONGAN</span>
+              <h3>龍眼蜜</h3>
+              <div class="product-spec">50g｜小寶石瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$90</div><button class="add-btn" data-id="p03"
+                  aria-label="加入龍眼蜜 50g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/荔枝蜜 玻璃瓶700g.png" alt="荔枝蜜商品預覽"><span
+                class="product-label">花香蜜韻</span></div>
+            <div class="product-info"><span class="product-category">HONEY · LYCHEE</span>
+              <h3>荔枝蜜</h3>
+              <div class="product-spec">700g｜玻璃瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$700</div><button class="add-btn" data-id="p04"
+                  aria-label="加入荔枝蜜 700g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/荔枝蜜 塑膠瓶250g.png" alt="荔枝蜜商品預覽"><span
+                class="product-label">方便擠壓</span></div>
+            <div class="product-info"><span class="product-category">HONEY · LYCHEE</span>
+              <h3>荔枝蜜</h3>
+              <div class="product-spec">250g｜軟式擠壓瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$260</div><button class="add-btn" data-id="p05"
+                  aria-label="加入荔枝蜜 250g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/荔枝蜜 小寶石罐50g.png" alt="荔枝蜜商品預覽"><span
+                class="product-label">隨身小瓶</span></div>
+            <div class="product-info"><span class="product-category">HONEY · LYCHEE</span>
+              <h3>荔枝蜜</h3>
+              <div class="product-spec">50g｜小寶石瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$80</div><button class="add-btn" data-id="p06"
+                  aria-label="加入荔枝蜜 50g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/百花蜜 玻璃瓶700g.png" alt="百花蜜商品預覽"><span
+                class="product-label">自然花香</span></div>
+            <div class="product-info"><span class="product-category">HONEY · WILDFLOWER</span>
+              <h3>百花蜜</h3>
+              <div class="product-spec">700g｜玻璃瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$700</div><button class="add-btn" data-id="p07"
+                  aria-label="加入百花蜜 700g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/百花蜜 塑膠瓶250g.png" alt="百花蜜商品預覽"><span
+                class="product-label">方便擠壓</span></div>
+            <div class="product-info"><span class="product-category">HONEY · WILDFLOWER</span>
+              <h3>百花蜜</h3>
+              <div class="product-spec">250g｜軟式擠壓瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$260</div><button class="add-btn" data-id="p08"
+                  aria-label="加入百花蜜 250g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="honey">
+            <div class="product-image"><img src="img/百花蜜 小寶石罐50g.png" alt="百花蜜商品預覽"><span
+                class="product-label">隨身小瓶</span></div>
+            <div class="product-info"><span class="product-category">HONEY · WILDFLOWER</span>
+              <h3>百花蜜</h3>
+              <div class="product-spec">50g｜小寶石瓶</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$80</div><button class="add-btn" data-id="p09"
+                  aria-label="加入百花蜜 50g">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="gift">
+            <div class="product-image"><img src="img/蜂蜜隨身包20g_3.png" alt="蜂蜜便利包提桶盒商品預覽"><span
+                class="product-label">送禮推薦</span></div>
+            <div class="product-info"><span class="product-category">GIFT SET</span>
+              <h3>蜂蜜便利包攜行盒</h3>
+              <div class="product-spec">20g × 10入／盒｜隨身包裝盒</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$300</div><button class="add-btn" data-id="p10"
+                  aria-label="加入蜂蜜便利包攜行盒">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="gift">
+            <div class="product-image"><img src="img/蜂蜜 花粉 隨身包禮盒2(20g_12).png" alt="蜂蜜便利包伴手禮盒商品預覽"><span
+                class="product-label">伴手禮</span></div>
+            <div class="product-info"><span class="product-category">GIFT SET</span>
+              <h3>蜂蜜便利包伴手禮盒</h3>
+              <div class="product-spec">20g × 12入／盒｜禮盒</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$390</div><button class="add-btn" data-id="p11"
+                  aria-label="加入蜂蜜便利包伴手禮盒">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="pollen">
+            <div class="product-image"><img src="img/花粉 蜂蜜隨身包禮盒20g_10.png" alt="花粉便利包商品預覽"><span
+                class="product-label">蜂花粉</span></div>
+            <div class="product-info"><span class="product-category">BEE POLLEN</span>
+              <h3>花粉便利包攜行盒</h3>
+              <div class="product-spec">3g × 10入／盒｜隨身包裝盒</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$200</div><button class="add-btn" data-id="p12"
+                  aria-label="加入花粉便利包攜行盒">＋</button>
+              </div>
+            </div>
+          </article>
+          <article class="product-card" data-category="royal">
+            <div class="product-image"><img src="img/蜂王乳500g.png" alt="蜂王乳商品預覽"><span class="product-label">蜂產品</span>
+            </div>
+            <div class="product-info"><span class="product-category">ROYAL JELLY</span>
+              <h3>蜂王乳</h3>
+              <div class="product-spec">500g｜罐</div>
+              <div class="product-bottom">
+                <div class="product-price">NT$1,500</div><button class="add-btn" data-id="p13"
+                  aria-label="加入蜂王乳 500g">＋</button>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div class="cooperation" id="cooperation">
+          <div class="cooperation-head">
+            <div><span class="eyebrow" style="color:#efd199">GROW TOGETHER</span>
+              <h3>讓蜜蜂，成為農業的好夥伴。</h3>
+            </div>
+            <p>綠碧農場也期待與更多農友及合作夥伴交流，透過蜜蜂授粉與農業合作，讓土地孕育更多可能。</p>
+          </div>
+          <div class="cooperation-grid">
+            <article class="cooperation-card">
+              <!-- COOPERATION 蜜蜂授粉照片：替換為實際授粉服務紀錄 -->
+              <img src="img/蜂場日常，記錄每一份用心6.JPG" alt="蜜蜂採集花蜜">
+              <div>
+                <h4>蜜蜂授粉合作</h4>
+                <p>依作物與花期需求，洽談蜂群授粉合作。</p><a href="#contact">洽詢合作　→</a>
+              </div>
+            </article>
+            <article class="cooperation-card">
+              <!-- COOPERATION 瓜果農合作照片：替換為實際果園或合作農場照片 -->
+              <img src="img/蜂場日常，記錄每一份用心2.JPG" alt="新鮮水果與農作物">
+              <div>
+                <h4>瓜果農異業合作</h4>
+                <p>串連在地農友與農產品，創造更多共好機會。</p><a href="#contact">洽詢合作　→</a>
+              </div>
+            </article>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section education-section" id="education">
+      <div class="container">
+        <div class="education-panel">
+          <div class="education-copy">
+            <span class="eyebrow" style="color:#ec6014">BEE KNOWLEDGE</span>
+            <h2>對蜂蜜有疑問？<br>一起認識蜜蜂。</h2>
+            <p>從蜂蜜知識、保存方式到食農教育，讓每一次品嚐，都多一點理解；也歡迎學校、團體與親子家庭洽詢農場體驗。</p>
+            <a href="#contact" class="btn">課程與體驗洽詢　→</a>
+          </div>
+          <div class="faq-list" id="faqList">
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>蜂蜜為什麼會結晶？</span><span>＋</span></button>
+              <div class="faq-answer">
+                <p>蜂蜜是天然的葡萄糖與果糖混合物，葡萄糖在適合的條件下可能形成結晶。結晶是蜂蜜可能出現的自然現象，並不代表蜂蜜變質。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>蜂蜜應該如何保存？</span><span>＋</span></button>
+              <div class="faq-answer">
+                <p>建議將蜂蜜密封，放在陰涼、乾燥處，避免陽光直射與水分進入。取用時使用乾燥、清潔的器具。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>蜂蜜開封後需要冷藏嗎？</span><span>＋</span></button>
+              <div class="faq-answer">
+                <p>一般蜂蜜可依產品標示密封保存於陰涼乾燥處。若產品包裝另有保存指示，請以產品標示為準。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>為什麼要吃蜜蜂巢？</span><span>＋</span></button>
+              <div class="faq-answer">
+                <p>蜂蜜含有人體所必需的酵素、胺基酸、益生菌等，蜂巢蜜裡這些酵素的含量絕對是一般蜂蜜的好幾倍。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>農場有提供食農教育或體驗嗎？</span><span>＋</span></button>
+              <div class="faq-answer">
+                <p>歡迎學校、團體及親子家庭洽詢課程或農場體驗。實際活動內容、開放時間與預約方式，請透過下方聯絡表單詢問。</p>
+              </div>
+            </div>
+            <div class="faq-item">
+              <button class="faq-question" aria-expanded="false"><span>小孩能吃嗎？</span><span>＋</span></button>
+              <div class="faq-answer">
+                <p>一歲以下的嬰兒禁止食用，蜂蜜可能含有肉毒桿菌孢子，嬰兒腸道菌叢尚未發育完全，食用有引發肉毒桿菌中毒的風險。</p>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section contact-section" id="contact">
+      <div class="container contact-grid">
+        <div class="contact-copy">
+          <span class="eyebrow">GET IN TOUCH</span>
+          <h2>以自然為本，<br>以蜜蜂為伴。</h2>
+          <p>無論是商品訂購、產品問題、農場參訪，或是授粉與異業合作，都歡迎留下訊息，我們會再與你聯繫。</p>
+          <p>我們相信，真正的美好，來自對自然的尊重；而每一份純淨，都值得用心守護。讓綠意延續，讓生命共生，讓自然的美好走進每個人的生活。</p>
+          <div class="contact-detail">
+            <div><span>✉</span><span><b>電子信箱</b><small>kk68096@yahoo.com.tw</small></span></div>
+            <div><span>☎</span><span><b>聯絡電話</b><small>0927-751-007</small></span></div>
+            <div><span>⌖</span><span><b>農場地址</b><small>大雅蜂場: 臺中市大雅區秀山里平和二路 18 號</small></span></div>
+          </div>
+        </div>
+        <form class="contact-form" id="contactForm">
+          <div class="form-grid">
+            <div class="field"><label for="contactName">姓名 *</label><input id="contactName" name="name" required
+                placeholder="請輸入姓名"></div>
+            <div class="field"><label for="contactPhone">聯絡電話 *</label><input id="contactPhone" name="phone" required
+                type="tel" placeholder="請輸入電話"></div>
+            <div class="field"><label for="contactEmail">電子信箱</label><input id="contactEmail" name="email" type="email"
+                placeholder="name@example.com"></div>
+            <div class="field"><label for="contactType">洽詢類型</label><select id="contactType" name="type">
+                <option>商品訂購</option>
+                <option>商品問題</option>
+                <option>蜜蜂授粉合作</option>
+                <option>瓜果農異業合作</option>
+                <option>食農教育／農場體驗</option>
+                <option>其他</option>
+              </select></div>
+            <div class="field full"><label for="contactMessage">訊息內容 *</label><textarea id="contactMessage"
+                name="message" required placeholder="請告訴我們你的需求……"></textarea></div>
+          </div>
+          <button class="btn" type="submit">送出訊息　→</button>
+          <p class="form-note">此為前端展示表單，送出後會顯示成功提示；正式上線需串接電子郵件或表單服務。</p>
+          <div class="success-message" id="contactSuccess">感謝你的留言！表單展示已成功送出，正式網站請串接農場收件系統。</div>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <a class="brand" href="#home"><img src="img/綠碧農場_LOGO.png" alt="綠碧農場 Green And Bee" class="footer-logo"></a>
+          <p>我們希望，讓人們吃進身體的，是自然孕育的美好，而不是不必要的負擔。</p>
+          <div class="socials">
+  <a href="https://www.facebook.com/share/1ELpci5KN8/?mibextid=wwXIfr"
+     target="_blank"
+     rel="noopener noreferrer">FB</a>
+
+  <a href="https://www.instagram.com/greenandbee_taichung?evlk=MW9mcWc1dGRjMnUxag=="
+     target="_blank"
+     rel="noopener noreferrer">IG</a>
+</div>
+        </div>
+        <div class="footer-col">
+          <h4>EXPLORE</h4><a href="#about">品牌故事</a><a href="#journal">蜂場紀錄</a><a href="#products">蜂產品</a><a
+            href="#education">蜜蜂 QA</a>
+        </div>
+        <div class="footer-col">
+          <h4>OUR PRODUCTS</h4><a href="#products">龍眼蜜</a><a href="#products">荔枝蜜</a><a href="#products">百花蜜</a><a
+            href="#products">蜂花粉／蜂王乳</a>
+        </div>
+        <div class="footer-col">
+          <h4>CONTACT</h4><a href="#contact">訂購洽詢</a><a href="#cooperation">合作提案</a><a href="#contact">農場體驗</a>
+          <p>服務資訊請以農場公告為準</p>
+        </div>
+      </div>
+      <div class="footer-bottom"><span>© <span id="year"></span> GREEN AND BEE 綠碧農場. All Rights Reserved.</span><span>自然
+          · 蜜蜂 · 好蜂蜜</span></div>
+    </div>
+  </footer>
+
+  <div class="overlay" id="overlay"></div>
+  <aside class="cart-drawer" id="cartDrawer" aria-label="購物車">
+    <div class="drawer-head">
+      <h3>你的購物車 <span style="font:300 .75rem var(--sans);color:var(--muted)" id="drawerCount">(0)</span></h3><button
+        class="icon-btn" id="closeCart" aria-label="關閉購物車">✕</button>
+    </div>
+    <div class="drawer-items" id="cartItems">
+      <div class="empty-cart">購物車目前是空的。<br>挑選喜歡的蜂產品吧！</div>
+    </div>
+    <div class="drawer-foot">
+      <div class="subtotal"><span>商品總計</span><strong id="cartTotal">NT$0</strong></div><button class="btn"
+        id="checkoutBtn">前往結帳　→</button>
+    </div>
+  </aside>
+
+  <div class="modal" id="checkoutModal" role="dialog" aria-modal="true" aria-labelledby="checkoutTitle">
+    <div class="modal-card">
+      <div class="modal-head">
+        <h3 id="checkoutTitle">訂購資料</h3><button class="icon-btn" id="closeCheckout" aria-label="關閉結帳視窗">✕</button>
+      </div>
+      <div id="checkoutSummary"
+        style="font-size:.8rem;color:var(--muted);padding:0 0 16px;border-bottom:1px solid var(--line);margin-bottom:20px">
+      </div>
+      <form id="checkoutForm">
+        <div class="form-grid">
+          <div class="field"><label for="buyerName">收件人姓名 *</label><input id="buyerName" name="buyerName" required>
+          </div>
+          <div class="field"><label for="buyerPhone">聯絡電話 *</label><input id="buyerPhone" name="buyerPhone" type="tel"
+              required></div>
+          <div class="field full"><label for="buyerEmail">電子信箱 *</label><input id="buyerEmail" name="buyerEmail"
+              type="email" required></div>
+          <div class="field full"><label for="buyerAddress">收件地址 *</label><input id="buyerAddress" name="buyerAddress"
+              required></div>
+          <div class="field full"><label for="buyerNote">訂單備註</label><textarea id="buyerNote" name="buyerNote"
+              placeholder="選填"></textarea></div>
+        </div>
+        <button class="btn" type="submit" style="width:100%">確認送出訂單　→</button>
+      </form>
+      <div class="success-message" id="checkoutSuccess">訂購資料已成功送出！這是前端展示流程，尚未建立實際訂單或付款。</div>
+    </div>
+  </div>
+  <div class="toast" id="toast">已加入購物車</div>
+  <div class="honey-cursor">🍯</div>
+
+  <script src="script.js"></script>
+</body>
+
+</html>
